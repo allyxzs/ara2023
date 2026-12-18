@@ -1,0 +1,18 @@
+[package]
+name = "ara2023"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2023 Power Line Robot Inspector - local-first, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara2023"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara2023"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
